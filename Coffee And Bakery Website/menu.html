@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-sans { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body>
+    
+<nav class="bg-[#F5F0E6] border-b border-[#E8DCC4] mb-3 sticky top-0 z-[100] shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-20">
+      
+      <div class="flex items-center space-x-4 shrink-0">
+        <img class="h-12 w-12 rounded-full object-cover border border-[#E8DCC4]" src="Logo.jpg" alt="Logo">
+        <span class="font-serif text-lg md:text-xl font-bold text-[#6B4423] leading-tight">
+          COFFEE AND <br class="hidden md:block lg:hidden"> BAKERY
+        </span>
+      </div>
+
+      <div class="hidden lg:flex items-center space-x-8 text-[#6B4423] font-medium ml-auto mr-10">
+        <a href="index.html" class="hover:text-amber-700 transition">Home</a>
+        <a href="about.html" class="hover:text-amber-700 transition">About</a>
+        <a href="menu.html" class="hover:text-amber-700 transition">Menu</a>
+        <a href="contact.html" class="hover:text-amber-700 transition">Contact</a>
+      </div>
+
+      <div class="hidden md:flex items-center space-x-4">
+          <div class="relative hidden xl:block">
+              <input type="text" placeholder="Search..." class="bg-white border border-[#E8DCC4] rounded-full py-1.5 px-4 text-sm focus:outline-none w-40 focus:ring-1 focus:ring-[#6B4423]">
+          </div>
+          <button class="bg-[#6B4423] text-white px-6 py-2 rounded-full font-semibold hover:bg-[#8B5E34] transition shrink-0">
+            Order Now
+          </button>
+      </div>
+
+      <button id="hamburger" class="lg:hidden p-2 text-[#6B4423] hover:bg-[#E8DCC4] rounded-lg transition ml-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+        </svg>
+      </button>
+
+    </div>
+  </div>
+
+  <div id="nav-menu" class="hidden lg:hidden bg-[#F5F0E6] border-t border-[#E8DCC4] p-6 shadow-2xl">
+    <div class="flex flex-col space-y-4 text-center">
+        <a href="index.html" class="text-xl font-serif text-[#6B4423] py-2 border-b border-[#E8DCC4]/50">Home</a>
+        <a href="about.html" class="text-xl font-serif text-[#6B4423] py-2 border-b border-[#E8DCC4]/50">About</a>
+        <a href="menu.html" class="text-xl font-serif text-[#6B4423] py-2 border-b border-[#E8DCC4]/50">Menu</a>
+        <a href="contact.html" class="text-xl font-serif text-[#6B4423] py-2 border-b border-[#E8DCC4]/50">Contact</a>
+        <button class="bg-[#6B4423] text-white py-4 rounded-2xl font-bold mt-4">ORDER NOW</button>
+    </div>
+  </div>
+</nav>
+
+
+
+<section class="bg-[#F5F0E6] pt-24 pb-12">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h1 class="text-6xl md:text-7xl font-serif text-[#6B4423] mb-4">Our Menu</h1>
+    <p class="text-[#6B4423]/60 uppercase tracking-[0.2em] text-sm">Handcrafted • Organic • Freshly Baked</p>
+  </div>
+</section>
+
+
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center space-x-4 mb-12">
+      <h2 class="text-3xl font-serif text-[#6B4423] shrink-0">Artisan Breads</h2>
+      <div class="w-full h-px bg-[#E8DCC4]"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+      <div class="group cursor-pointer">
+        <div class="relative overflow-hidden rounded-3xl aspect-[4/5] mb-4">
+          <img src="bread2.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="Sourdough">
+          <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-1 rounded-full text-xs font-bold text-[#6B4423]">DAILY SPECIAL</div>
+        </div>
+        <div class="flex justify-between items-end">
+          <div>
+            <h3 class="text-2xl font-serif text-[#6B4423]">Heritage Sourdough</h3>
+            <p class="text-[#6B4423]/60 text-sm">36-hour slow fermentation</p>
+          </div>
+          <p class="text-xl font-serif text-[#6B4423]">Rupees 900</p>
+        </div>
+      </div>
+
+      <div class="group cursor-pointer">
+        <div class="relative overflow-hidden rounded-3xl aspect-[4/5] mb-4 text-center">
+          <img src="Bread.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="Baguette">
+        </div>
+        <div class="flex justify-between items-end">
+          <div>
+            <h3 class="text-2xl font-serif text-[#6B4423]">French Baguette</h3>
+            <p class="text-[#6B4423]/60 text-sm">Crispy crust, airy center</p>
+          </div>
+          <p class="text-xl font-serif text-[#6B4423]">Rupees 500</p>
+        </div>
+      </div>
+      
+      <div class="group cursor-pointer">
+        <div class="relative overflow-hidden rounded-3xl aspect-[4/5] mb-4">
+          <img src="dry.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="Rye Bread">
+        </div>
+        <div class="flex justify-between items-end">
+          <div>
+            <h3 class="text-2xl font-serif text-[#6B4423]">Dark Forest Rye</h3>
+            <p class="text-[#6B4423]/60 text-sm">With caraway and molasses</p>
+          </div>
+          <p class="text-xl font-serif text-[#6B4423]">Rupees 1200</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-16 bg-[#F5F0E6]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center space-x-4 mb-12">
+      <div class="w-full h-px bg-[#D9C5B2]"></div>
+      <h2 class="text-3xl font-serif text-[#6B4423] shrink-0">Signature Pastries</h2>
+      <div class="w-full h-px bg-[#D9C5B2]"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+      <div class="flex space-x-6 items-center bg-white p-6 rounded-[30px] shadow-sm hover:shadow-md transition">
+        <img src="yum.jpg" class="w-32 h-32 rounded-2xl object-cover" alt="Croissant">
+        <div class="flex-1">
+          <div class="flex justify-between border-b border-dotted border-[#6B4423]/30 pb-2 mb-2">
+            <h3 class="text-xl font-serif text-[#6B4423]">Almond Croissant</h3>
+            <span class="text-[#6B4423]">Rupees 600</span>
+          </div>
+          <p class="text-sm text-[#6B4423]/60 italic">Twice-baked with house-made frangipane</p>
+        </div>
+      </div>
+
+      <div class="flex space-x-6 items-center bg-white p-6 rounded-[30px] shadow-sm hover:shadow-md transition">
+        <img src="Pastries.jpg" class="w-32 h-32 rounded-2xl object-cover" alt="Pain au Chocolat">
+        <div class="flex-1">
+          <div class="flex justify-between border-b border-dotted border-[#6B4423]/30 pb-2 mb-2">
+            <h3 class="text-xl font-serif text-[#6B4423]">Pain au Chocolat</h3>
+            <span class="text-[#6B4423]">Rupees 400</span>
+          </div>
+          <p class="text-sm text-[#6B4423]/60 italic">70% Valrhona dark chocolate center</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+      <div>
+        <h2 class="text-5xl md:text-6xl font-serif text-[#6B4423]">The Coffee Gallery</h2>
+        <p class="text-[#6B4423]/60 mt-4 uppercase tracking-[0.3em] text-sm font-bold">Organic Beans • Roasted in Small Batches</p>
+      </div>
+      <div class="h-px flex-1 bg-[#E8DCC4] mx-8 hidden md:block"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+      
+      <div class="group">
+        <div class="relative overflow-hidden rounded-[40px] aspect-[4/5] mb-6 shadow-lg transition-all duration-500 group-hover:shadow-2xl">
+          <img src="Iced Coffee.jpg" alt="Iced Latte" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+            <p class="text-white text-sm italic">"Our signature espresso layered over cold organic milk and vanilla bean."</p>
+          </div>
+        </div>
+        <div class="flex justify-between items-center px-2">
+          <div>
+            <h3 class="text-2xl font-serif text-[#6B4423]">Iced Vanilla Latte</h3>
+            <span class="text-xs font-bold text-[#6B4423]/40 uppercase tracking-widest">Customer Favorite</span>
+          </div>
+          <span class="text-xl font-serif text-[#6B4423]">Rupees 700</span>
+        </div>
+      </div>
+
+      <div class="group lg:mt-12"> <div class="relative overflow-hidden rounded-[40px] aspect-[4/5] mb-6 shadow-lg transition-all duration-500 group-hover:shadow-2xl">
+          <img src="cappuccino.jpg" alt="Cappuccino" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+            <p class="text-white text-sm italic">"Velvety micro-foam met with a bold double shot of espresso."</p>
+          </div>
+        </div>
+        <div class="flex justify-between items-center px-2">
+          <div>
+            <h3 class="text-2xl font-serif text-[#6B4423]">Classic Cappuccino</h3>
+            <span class="text-xs font-bold text-[#6B4423]/40 uppercase tracking-widest">Traditional</span>
+          </div>
+          <span class="text-xl font-serif text-[#6B4423]">Rupees 450</span>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="relative overflow-hidden rounded-[40px] aspect-[4/5] mb-6 shadow-lg transition-all duration-500 group-hover:shadow-2xl">
+          <img src="coffee.jpg" alt="Flat White" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+            <p class="text-white text-sm italic">"A smooth, ristretto-based delight for the coffee purist."</p>
+          </div>
+        </div>
+        <div class="flex justify-between items-center px-2">
+          <div>
+            <h3 class="text-2xl font-serif text-[#6B4423]">Artisan Flat White</h3>
+            <span class="text-xs font-bold text-[#6B4423]/40 uppercase tracking-widest">Barista Pick</span>
+          </div>
+          <span class="text-xl font-serif text-[#6B4423]">Rupees 550</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="py-24 bg-[#FAF9F6]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-serif text-[#6B4423] mb-4">Sweets & Celebrations</h2>
+      <p class="text-[#6B4423]/60 uppercase tracking-widest text-xs font-bold">Indulgence in every bite</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 h-auto md:h-[800px]">
+      
+      <div class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-[40px] shadow-lg">
+        <img src="cake.jpg" alt="Signature Cakes" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#6B4423]/80 via-transparent to-transparent flex flex-col justify-end p-10">
+          <span class="text-white/80 uppercase tracking-widest text-xs font-bold mb-2">Signature Collection</span>
+          <h3 class="text-4xl font-serif text-white mb-2">Custom Celebration Cakes</h3>
+          <p class="text-white/70 mb-4 max-w-sm">From velvet sponges to rich ganache, designed for your special moments.</p>
+          <span class="text-white font-serif text-2xl">Starting at Rupees 4000</span>
+        </div>
+      </div>
+
+      <div class="md:col-span-2 relative group overflow-hidden rounded-[40px] shadow-lg h-[300px] md:h-auto">
+        <img src="Donut.jpg" alt="Artisan Donuts" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+        <div class="absolute top-6 left-6">
+          <div class="bg-white/90 backdrop-blur-md px-4 py-2 rounded-2xl shadow-sm">
+            <h3 class="text-xl font-serif text-[#6B4423]">Glazed Donuts</h3>
+            <p class="text-[#6B4423]/60 text-xs font-bold uppercase">Rupees 300</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="md:col-span-2 relative group overflow-hidden rounded-[40px] shadow-lg h-[300px] md:h-auto">
+        <img src="biscuits.jpg" alt="Biscuits" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+        <div class="absolute top-6 left-6">
+          <div class="bg-white/90 backdrop-blur-md px-4 py-2 rounded-2xl shadow-sm">
+            <h3 class="text-xl font-serif text-[#6B4423]">Buttery Biscuits</h3>
+            <p class="text-[#6B4423]/60 text-xs font-bold uppercase">Rupees 270</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-[#E8DCC4] pt-12">
+      <div>
+        <h4 class="font-bold text-[#6B4423] mb-2 uppercase text-xs tracking-tighter">Donut Flavors</h4>
+        <ul class="text-[#6B4423]/70 text-sm space-y-1 italic">
+          <li>Honey Glaze</li>
+          <li>Dark Choco Sprinkle</li>
+          <li>Wild Berry Filled</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-[#6B4423] mb-2 uppercase text-xs tracking-tighter">Biscuit Types</h4>
+        <ul class="text-[#6B4423]/70 text-sm space-y-1 italic">
+          <li>Sea Salt Choco Chip</li>
+          <li>Oat & Cranberry</li>
+          <li>Classic Shortbread</li>
+        </ul>
+      </div>
+      </div>
+  </div>
+</section>
+
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const btn = document.getElementById('hamburger');
+    const menu = document.getElementById('nav-menu');
+
+    if (btn && menu) {
+      btn.addEventListener('click', function() {
+        console.log("Menu button clicked!"); // If you see this in Inspect element, it's working
+        menu.classList.toggle('hidden');
+      });
+    } else {
+      console.error("Menu elements not found. Check your IDs.");
+    }
+  });
+</script>
+
+
+
+</body>
+</html>

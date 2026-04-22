@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-sans { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body>
+    
+<nav class="bg-[#F5F0E6] border-b border-[#E8DCC4] mb-3 sticky top-0 z-[100] shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-20">
+      
+      <div class="flex items-center space-x-4 shrink-0">
+        <img class="h-12 w-12 rounded-full object-cover border border-[#E8DCC4]" src="Logo.jpg" alt="Logo">
+        <span class="font-serif text-lg md:text-xl font-bold text-[#6B4423] leading-tight">
+          COFFEE AND <br class="hidden md:block lg:hidden"> BAKERY
+        </span>
+      </div>
+
+      <div class="hidden lg:flex items-center space-x-8 text-[#6B4423] font-medium ml-auto mr-10">
+        <a href="index.html" class="hover:text-amber-700 transition">Home</a>
+        <a href="about.html" class="hover:text-amber-700 transition">About</a>
+        <a href="menu.html" class="hover:text-amber-700 transition">Menu</a>
+        <a href="contact.html" class="hover:text-amber-700 transition">Contact</a>
+      </div>
+
+      <div class="hidden md:flex items-center space-x-4">
+          <div class="relative hidden xl:block">
+              <input type="text" placeholder="Search..." class="bg-white border border-[#E8DCC4] rounded-full py-1.5 px-4 text-sm focus:outline-none w-40 focus:ring-1 focus:ring-[#6B4423]">
+          </div>
+          <button class="bg-[#6B4423] text-white px-6 py-2 rounded-full font-semibold hover:bg-[#8B5E34] transition shrink-0">
+            Order Now
+          </button>
+      </div>
+
+      <button id="hamburger" class="lg:hidden p-2 text-[#6B4423] hover:bg-[#E8DCC4] rounded-lg transition ml-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+        </svg>
+      </button>
+
+    </div>
+  </div>
+
+  <div id="nav-menu" class="hidden lg:hidden bg-[#F5F0E6] border-t border-[#E8DCC4] p-6 shadow-2xl">
+    <div class="flex flex-col space-y-4 text-center">
+        <a href="index.html" class="text-xl font-serif text-[#6B4423] py-2 border-b border-[#E8DCC4]/50">Home</a>
+        <a href="about.html" class="text-xl font-serif text-[#6B4423] py-2 border-b border-[#E8DCC4]/50">About</a>
+        <a href="menu.html" class="text-xl font-serif text-[#6B4423] py-2 border-b border-[#E8DCC4]/50">Menu</a>
+        <a href="contact.html" class="text-xl font-serif text-[#6B4423] py-2 border-b border-[#E8DCC4]/50">Contact</a>
+        <button class="bg-[#6B4423] text-white py-4 rounded-2xl font-bold mt-4">ORDER NOW</button>
+    </div>
+  </div>
+</nav>
+
+
+
+<section class="bg-[#F5F0E6] pt-24 pb-12">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h1 class="text-6xl md:text-7xl font-serif text-[#6B4423] mb-4">Let's Chat</h1>
+    <p class="text-[#6B4423]/60 uppercase tracking-[0.3em] text-sm font-bold">Fresh Coffee is just a visit away</p>
+  </div>
+</section>
+
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-20 items-start">
+      
+      <div class="space-y-12">
+        <div class="relative group h-[400px] overflow-hidden rounded-[40px] shadow-2xl">
+          <img src="store1.jpg" alt="Shop Front" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-[#6B4423]/20"></div>
+          <div class="absolute bottom-8 left-8 bg-white/90 backdrop-blur-md p-6 rounded-3xl">
+            <p class="font-serif text-[#6B4423] text-lg italic">"The smell of fresh bread starts here at 5 AM."</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="space-y-2">
+            <h4 class="text-[#6B4423] font-bold uppercase tracking-widest text-xs">Our Address</h4>
+            <p class="text-[#6B4423]/70 font-serif text-xl leading-relaxed">
+              123 Artisan Street,<br>
+              Bakery District, NY 10012
+            </p>
+          </div>
+          <div class="space-y-2">
+            <h4 class="text-[#6B4423] font-bold uppercase tracking-widest text-xs">Contact Details</h4>
+            <p class="text-[#6B4423]/70 font-serif text-xl">
+              hello@coffeeandbakery.com<br>
+              +1 (555) 123-4567
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-[#F5F0E6] p-10 md:p-14 rounded-[50px] shadow-sm border border-[#E8DCC4]">
+        <h3 class="text-3xl font-serif text-[#6B4423] mb-8">Send us a message</h3>
+        <form action="#" class="space-y-6">
+          <div class="space-y-2">
+            <label class="text-[#6B4423] font-bold uppercase tracking-tighter text-xs ml-2">Full Name</label>
+            <input type="text" placeholder="John Doe" class="w-full bg-white border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-[#6B4423] outline-none transition shadow-sm">
+          </div>
+
+          <div class="space-y-2">
+            <label class="text-[#6B4423] font-bold uppercase tracking-tighter text-xs ml-2">Email Address</label>
+            <input type="email" placeholder="john@example.com" class="w-full bg-white border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-[#6B4423] outline-none transition shadow-sm">
+          </div>
+
+          <div class="space-y-2">
+            <label class="text-[#6B4423] font-bold uppercase tracking-tighter text-xs ml-2">Subject</label>
+            <select class="w-full bg-white border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-[#6B4423] outline-none transition shadow-sm appearance-none">
+              <option>General Inquiry</option>
+              <option>Catering & Cakes</option>
+              <option>Wholesale Coffee</option>
+            </select>
+          </div>
+
+          <div class="space-y-2">
+            <label class="text-[#6B4423] font-bold uppercase tracking-tighter text-xs ml-2">Message</label>
+            <textarea rows="4" placeholder="How can we help you today?" class="w-full bg-white border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-[#6B4423] outline-none transition shadow-sm"></textarea>
+          </div>
+
+          <button class="w-full bg-[#6B4423] text-white py-5 rounded-2xl font-bold uppercase tracking-[0.2em] text-sm hover:bg-[#8B5E34] transition-all hover:shadow-xl transform hover:-translate-y-1">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const btn = document.getElementById('hamburger');
+    const menu = document.getElementById('nav-menu');
+
+    if (btn && menu) {
+      btn.addEventListener('click', function() {
+        console.log("Menu button clicked!"); // If you see this in Inspect element, it's working
+        menu.classList.toggle('hidden');
+      });
+    } else {
+      console.error("Menu elements not found. Check your IDs.");
+    }
+  });
+</script>
+
+
+
+</body>
+</html>
